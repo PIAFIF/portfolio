@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Portfolio Ilyas Afif</title>
+<meta name="claude:search" content="Portfolio personnel d'une page qui présente six projets numériques construits avec l'IA : ERP, quiz, recherche d'emploi, site de formation, alertes logement, appli Bluetooth. On fait défiler la page et une sphère 3D de captures d'écran se recompose autour de chaque projet. Fond clair, grande typographie, pied de page noir.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ilyas Afif, ingénieur d'affaires. Six projets construits avec l'IA : ERP, quiz, recherche d'emploi, site de formation, alertes logement et appli Bluetooth.">
+<meta property="og:title" content="Ilyas Afif, ingénieur d'affaires : six projets construits avec l'IA">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="ruler" aria-hidden="true"></div>
+
+<header>
+  <a href="#accueil">Ilyas Afif</a>
+  <nav aria-label="Sections"><a href="#projets">Projets</a><a href="#methode">Méthode</a></nav>
+  <a class="pill" href="#contact">Contact</a>
+</header>
+
+<main>
+  <section id="accueil" data-scene="sphere">
+    <div class="pin">
+      <h1><span>Ilyas Afif<br>construit</span> <span>des <span class="paren">(<span id="word">applis</span>)</span><br>avec l'IA</span></h1>
+      <div class="steps">
+        <p>Ingénieur d'affaires, je transforme des besoins métier en outils qui marchent. Voici six projets, dont trois ouverts à tous.</p>
+        <p>Faites défiler pour les voir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets" data-scene="wall">
+    <div class="pin">
+      <div class="side">
+        <h2>Six projets</h2>
+        <ul id="index"></ul>
+      </div>
+    </div>
+  </section>
+
+  <div id="cases"></div>
+
+  <section id="methode" data-scene="none">
+    <div class="method">
+      <h2>L'IA écrit vite.<br>Le reste est à moi.</h2>
+      <dl>
+        <div><dt>Partir d'un cas réel</dt><dd>Une déclaration de TVA, une recherche de logement, une trottinette. Le besoin est concret, donc le résultat se vérifie.</dd></div>
+        <div><dt>Cadrer avant de construire</dt><dd>J'écris les règles du métier et les limites, puis Claude Code travaille dans ce cadre, étape par étape.</dd></div>
+        <div><dt>Contrôler le résultat</dt><dd>Interteck a plus de trente scripts de test, dont un qui vérifie qu'un cabinet ne voit jamais les données d'un autre.</dd></div>
+        <div><dt>Mettre en service</dt><dd>Hébergement, base de données, paiement, tâches automatiques. Un projet compte quand quelqu'un peut s'en servir.</dd></div>
+      </dl>
+      <p class="tools">Claude Code, API Claude, Supabase, Netlify, React, TypeScript, GitHub Actions, Capacitor</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="foot">
+    <h2>Un poste, un projet,<br>une question ?</h2>
+    <a class="pill light" href="https://www.linkedin.com/in/afif-ilyas/" target="_blank" rel="noopener">M'écrire sur LinkedIn →</a>
+  </div>
+  <p class="giant" aria-hidden="true">Ilyas Afif</p>
+  <p class="fine">Captures réalisées avec des données de démonstration. Les écrans des alertes logement sont des illustrations.</p>
+</footer>
+
+<script src="projects.js"></script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>
