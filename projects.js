@@ -24,7 +24,7 @@ const PROJECTS = [
   { id: "bots", name: "Alertes logement", kind: ["phone", "phone", "phone"],
     lead: "Deux robots qui repèrent les loyers sous 800 €.",
     text: "Ils surveillent In'li dans toute l'Île-de-France et trois sites d'agences à Paris. Une nouvelle annonce dans le budget déclenche une notification sur le téléphone.",
-    facts: [["5 min", "entre deux passages prévus"], ["1 400+", "annonces déjà passées en revue"]],
+    facts: [["8", "départements surveillés"], ["1 400+", "annonces déjà passées en revue"]],
     note: "Usage personnel" },
   { id: "trot", name: "Trot", kind: ["phone", "phone", "phone"],
     lead: "Une appli Android qui pilote une trottinette en Bluetooth.",
